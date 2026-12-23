@@ -1,6 +1,6 @@
 # Bundled third-party components
 
-Procut Free's own code (`flow/`, `flow.py`, `procut.py`, `skills/`, `tools/`) is given away free by Ball Chaiyasit Ponpaipan (https://www.facebook.com/ballchaiyasitt/). You may use it for your own and your business's videos, with no warranty. Do not sell it or pass it on as your own product. The parts below belong to their authors and keep their own licences; their licence/notice files stay beside them in `.runtime`.
+Procut Free's own code (`flow/`, `flow.py`, `procut.py`, `skills/`, `tools/`) is given away free by Ball Chaiyasit Ponpaipan (https://www.facebook.com/ballchaiyasitt/). You may use it for your own and your business's videos, with no warranty. Do not sell it or pass it on as your own product. The parts below belong to their authors and keep their own licences. Their licence/notice files stay beside them in `.runtime`.
 
 | Component | Where | Licence |
 |---|---|---|
@@ -11,12 +11,12 @@ Procut Free's own code (`flow/`, `flow.py`, `procut.py`, `skills/`, `tools/`) is
 | PyTorch, Torchaudio | `.runtime/vad-env` | BSD-3-Clause |
 | Silero VAD | `.runtime/vad-env` | MIT |
 | Node.js, npm | `.runtime/support/portable/runtime` | MIT and bundled notices |
-| HyperFrames, Sharp, ONNX Runtime | `.runtime/support/portable/runtime` | Apache-2.0 / Apache-2.0 / MIT (libvips inside Sharp: LGPL-2.1-or-later) |
+| HyperFrames, Sharp, ONNX Runtime | `.runtime/support/portable/runtime` | Apache-2.0 / Apache-2.0 / MIT (libvips inside Sharp uses LGPL-2.1-or-later) |
 | U²-Net human segmentation model | `.runtime/support/portable/runtime/hyperframes-models` | Apache-2.0 |
 | FriBiDi | `assets/shaping` | LGPL-2.1 |
 | Kanit font | `assets/font.ttf` | SIL Open Font License 1.1 (`assets/OFL-kanit.txt`) |
 
-`assets/seed` and `assets/native` are blank CapCut project files with no media in them.
+`flow/project_writer.py` creates new project structures for each edit. No prebuilt CapCut projects or CapCut application files are bundled.
 
 Claude Code, Codex, CapCut and ElevenLabs accounts or credits are not included.
 
